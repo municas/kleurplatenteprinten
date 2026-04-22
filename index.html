@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover free printable coloring pages for kids and adults. Animals, unicorns, Peppa Pig, Paw Patrol, Nijntje and more. Free to download and print instantly." />
+  <title>Free Coloring Pages for Everyone | Kleurplaten Gratis Printen</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: #fafaf8;
+      color: #2c2c2a;
+      line-height: 1.75;
+    }
+
+    a { color: #3b6d11; text-decoration: underline; }
+    a:hover { color: #27500a; }
+
+    /* HERO */
+    .hero {
+      background: #f0f7e6;
+      border-bottom: 1px solid #d4e8b0;
+      padding: 64px 24px 56px;
+      text-align: center;
+    }
+    .hero-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: #d4e8b0;
+      color: #3b6d11;
+      padding: 4px 14px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: 36px;
+      font-weight: 700;
+      color: #1a3a06;
+      margin-bottom: 16px;
+      line-height: 1.25;
+    }
+    .hero p {
+      font-size: 17px;
+      color: #4a6030;
+      max-width: 600px;
+      margin: 0 auto 28px;
+    }
+    .hero-btn {
+      display: inline-block;
+      background: #3b6d11;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 13px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .hero-btn:hover { background: #27500a; color: #fff; }
+
+    /* CONTAINER */
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* INTRO SECTION */
+    .intro {
+      padding: 56px 0 40px;
+    }
+    .intro h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1a3a06;
+      margin-bottom: 16px;
+    }
+    .intro p {
+      font-size: 15.5px;
+      color: #444441;
+      margin-bottom: 14px;
+    }
+
+    /* CATEGORIES */
+    .categories {
+      padding: 40px 0 56px;
+    }
+    .categories h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1a3a06;
+      margin-bottom: 8px;
+    }
+    .categories .sub {
+      font-size: 15px;
+      color: #5f5e5a;
+      margin-bottom: 32px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #e0ecd0;
+      border-radius: 12px;
+      padding: 20px 20px 18px;
+      transition: border-color 0.2s, transform 0.15s;
+    }
+    .card:hover {
+      border-color: #3b6d11;
+      transform: translateY(-2px);
+    }
+    .card-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: #f0f7e6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+      font-size: 18px;
+    }
+    .card h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1a3a06;
+      margin-bottom: 6px;
+    }
+    .card p {
+      font-size: 13px;
+      color: #5f5e5a;
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+    .card a {
+      font-size: 13px;
+      font-weight: 700;
+      color: #3b6d11;
+      text-decoration: none;
+      border-bottom: 1.5px solid #d4e8b0;
+      padding-bottom: 1px;
+      transition: border-color 0.2s;
+    }
+    .card a:hover { border-color: #3b6d11; }
+
+    /* BENEFITS */
+    .benefits {
+      background: #f0f7e6;
+      border-top: 1px solid #d4e8b0;
+      border-bottom: 1px solid #d4e8b0;
+      padding: 56px 0;
+    }
+    .benefits h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1a3a06;
+      margin-bottom: 8px;
+    }
+    .benefits .sub {
+      font-size: 15px;
+      color: #4a6030;
+      margin-bottom: 28px;
+    }
+    .ben-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 14px;
+    }
+    .ben-item {
+      background: #fff;
+      border-radius: 10px;
+      padding: 16px 18px;
+      border: 1px solid #e0ecd0;
+    }
+    .ben-item strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: #1a3a06;
+      margin-bottom: 4px;
+    }
+    .ben-item span {
+      font-size: 13px;
+      color: #5f5e5a;
+      line-height: 1.6;
+    }
+
+    /* HOW TO */
+    .howto {
+      padding: 56px 0;
+    }
+    .howto h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1a3a06;
+      margin-bottom: 8px;
+    }
+    .howto .sub {
+      font-size: 15px;
+      color: #5f5e5a;
+      margin-bottom: 28px;
+    }
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .step {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      background: #fff;
+      border: 1px solid #e0ecd0;
+      border-radius: 10px;
+      padding: 16px 20px;
+    }
+    .step-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #3b6d11;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .step-text strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: #1a3a06;
+      margin-bottom: 2px;
+    }
+    .step-text span {
+      font-size: 13px;
+      color: #5f5e5a;
+    }
+
+    /* CLOSING */
+    .closing {
+      background: #1a3a06;
+      padding: 56px 24px;
+      text-align: center;
+    }
+    .closing h2 {
+      font-size: 26px;
+      font-weight: 700;
+      color: #f0f7e6;
+      margin-bottom: 14px;
+    }
+    .closing p {
+      font-size: 15px;
+      color: #a8c878;
+      max-width: 560px;
+      margin: 0 auto 28px;
+      line-height: 1.75;
+    }
+    .closing a.btn {
+      display: inline-block;
+      background: #f0f7e6;
+      color: #1a3a06;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 13px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .closing a.btn:hover { background: #d4e8b0; }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: #888780;
+      border-top: 1px solid #e8e6df;
+    }
+    footer a { color: #3b6d11; }
+
+    @media (max-width: 520px) {
+      .hero h1 { font-size: 26px; }
+      .grid { grid-template-columns: 1fr; }
+      .ben-list { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <span class="hero-tag">100% Free to Print</span>
+    <h1>Free Coloring Pages for Everyone</h1>
+    <p>Hundreds of free printable coloring pages for kids and adults. Animals, unicorns, cartoon characters, and so much more. Download, print, and start coloring in seconds.</p>
+    <a href="https://kleurplatenteprinten.nl/" class="hero-btn">Browse All Coloring Pages</a>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <div class="container">
+      <h2>Where Creativity Meets a Blank Page</h2>
+      <p>Coloring is one of those rare activities that works for absolutely everyone. It does not matter how old you are, how artistic you feel, or how much time you have. A great coloring page, a set of pencils, and a quiet moment is all it takes. Children build focus, develop fine motor skills, and express their creativity freely. Adults find calm, mindfulness, and a genuine escape from the noise of everyday life.</p>
+      <p>At <a href="https://kleurplatenteprinten.nl/">kleurplatenteprinten.nl</a> we have built a growing library of free printable coloring pages that covers everything children love. From beloved cartoon characters and magical creatures to animals, dinosaurs, and seasonal favorites. Every single page is completely free to download and print, with no registration and no hidden costs. Just find a page you love and print it.</p>
+      <p>We believe creativity should never have a price tag. That is why our collection will always be free, always be growing, and always be ready for your child the moment inspiration strikes.</p>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories">
+    <div class="container">
+      <h2>Explore Our Collection</h2>
+      <p class="sub">Seven categories, hundreds of pages, all completely free to print and color.</p>
+      <div class="grid">
+
+        <div class="card">
+          <div class="card-icon">&#127758;</div>
+          <h3>Animal Coloring Pages</h3>
+          <p>Lions, elephants, dolphins, foxes, unicorns and more. Thirty beautifully illustrated animal pages across six categories.</p>
+          <a href="https://kleurplatenteprinten.nl/dieren-kleurplaten/">Dieren Kleurplaten</a>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">&#127944;</div>
+          <h3>Lilo and Stitch</h3>
+          <p>Color your favourite blue alien and his Hawaiian best friend in fun, expressive scenes full of friendship and adventure.</p>
+          <a href="https://kleurplatenteprinten.nl/lilo-en-stitch-kleurplaten/">lilo &amp; stitch kleurplaat</a>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">&#129412;</div>
+          <h3>Unicorn Coloring Pages</h3>
+          <p>Magical, sparkly, and endlessly colorful. Easy unicorn coloring pages perfect for kids who love fantasy and glitter.</p>
+          <a href="https://kleurplatenteprinten.nl/unicorn-kleurplaat/">unicorn kleurplaat makkelijk</a>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">&#127795;</div>
+          <h3>Woezel en Pip</h3>
+          <p>Warm, cuddly, and completely charming. Bring these beloved Dutch characters to life with your favourite colors.</p>
+          <a href="https://kleurplatenteprinten.nl/woezel-en-pip-kleurplaten/">woezel en pip kerst kleurplaat</a>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">&#128055;</div>
+          <h3>Peppa Pig</h3>
+          <p>Everyone's favourite little pink pig is here and ready to color. Perfect for young Peppa fans of all ages.</p>
+          <a href="https://kleurplatenteprinten.nl/peppa-pig-kleurplaten/">peppa pig kleurplaat</a>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">&#128062;</div>
+          <h3>Paw Patrol</h3>
+          <p>Chase, Marshall, Skye and the whole crew are ready for action. Free Paw Patrol coloring pages for every young rescue fan.</p>
+          <a href="https://kleurplatenteprinten.nl/paw-patrol-kleurplaten/">Gratis Paw Patrol Kleurplaat</a>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">&#128048;</div>
+          <h3>Nijntje</h3>
+          <p>Simple, sweet, and timeless. Nijntje coloring pages are perfect for the youngest colorists who love this iconic little bunny.</p>
+          <a href="https://kleurplatenteprinten.nl/nijntje-kleurplaten/">nijntje tekening</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="benefits">
+    <div class="container">
+      <h2>Why Coloring is Good for Kids and Adults</h2>
+      <p class="sub">More than just a fun activity, coloring has real benefits for minds of all ages.</p>
+      <div class="ben-list">
+        <div class="ben-item">
+          <strong>Builds focus and concentration</strong>
+          <span>Sitting with a coloring page trains children to stay on task and see something through from start to finish.</span>
+        </div>
+        <div class="ben-item">
+          <strong>Develops fine motor skills</strong>
+          <span>Holding a pencil and coloring within lines strengthens the small muscles children need for writing.</span>
+        </div>
+        <div class="ben-item">
+          <strong>Sparks creativity</strong>
+          <span>There are no wrong colors. Coloring gives children total freedom to make their own creative choices.</span>
+        </div>
+        <div class="ben-item">
+          <strong>Reduces stress</strong>
+          <span>For adults, coloring activates the same calming parts of the brain as meditation. A real and proven benefit.</span>
+        </div>
+        <div class="ben-item">
+          <strong>Encourages screen free time</strong>
+          <span>A printed coloring page is one of the simplest and most effective alternatives to screen time for children.</span>
+        </div>
+        <div class="ben-item">
+          <strong>Brings the family together</strong>
+          <span>Coloring works for all ages at the same table. No skill gap, no competition, just calm creative time together.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO -->
+  <section class="howto">
+    <div class="container">
+      <h2>How to Get Your Free Coloring Page</h2>
+      <p class="sub">Three simple steps and your coloring page is ready to print.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-text">
+            <strong>Browse and choose</strong>
+            <span>Visit our site, explore the categories, and click on the coloring page that catches your eye.</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-text">
+            <strong>Download in one click</strong>
+            <span>Hit the download button to save the file to your device. No account needed, no sign-up required.</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-text">
+            <strong>Print and start coloring</strong>
+            <span>Print on plain white A4 paper, hand over the pencils, and let the creativity begin.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing">
+    <h2>Ready to Start Coloring?</h2>
+    <p>From animals and dinosaurs to unicorns, Peppa Pig, Paw Patrol, Nijntje, and so much more. Every page on our site is completely free, ready to print, and waiting for your child. New coloring pages are added regularly so there is always something fresh to discover.</p>
+    <a href="https://kleurplatenteprinten.nl/" class="btn">Visit kleurplatenteprinten.nl</a>
+  </section>
+
+  <!-- RESOURCES -->
+  <section class="howto" style="padding: 48px 0;">
+    <div class="container">
+      <h2 style="font-size:22px; color:#1a3a06; font-weight:700; margin-bottom:8px;">Helpful Resources</h2>
+      <p style="font-size:15px; color:#5f5e5a; margin-bottom:24px;">Looking for more coloring inspiration? We have put together additional resources to help you find the perfect page quickly and easily.</p>
+      <div style="display:flex; flex-direction:column; gap:14px;">
+        <div style="background:#fff; border:1px solid #e0ecd0; border-radius:10px; padding:18px 22px;">
+          <strong style="display:block; font-size:14px; color:#1a3a06; margin-bottom:4px;">Our Main Collection</strong>
+          <span style="font-size:13px; color:#5f5e5a;">Browse and download hundreds of free coloring pages instantly at <a href="https://kleurplatenteprinten.nl/" style="color:#3b6d11; font-weight:700;">kleurplaten printen</a>. No sign-up, no cost, just great coloring pages ready to print.</span>
+        </div>
+        <div style="background:#fff; border:1px solid #e0ecd0; border-radius:10px; padding:18px 22px;">
+          <strong style="display:block; font-size:14px; color:#1a3a06; margin-bottom:4px;">Free Printable Coloring Pages — Google Site</strong>
+          <span style="font-size:13px; color:#5f5e5a;">Discover even more free printable coloring pages for kids and adults on our Google Site. A great resource for parents, teachers, and anyone looking for creative coloring activities. Visit us at <a href="https://sites.google.com/view/freeprintablecoloringpages/home" style="color:#3b6d11; font-weight:700;">freeprintablecoloringpages</a>.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>All coloring pages are free to download and print. No sign-up required. Visit <a href="https://kleurplatenteprinten.nl/">kleurplatenteprinten.nl</a> for the full collection.</p>
+  </footer>
+
+</body>
+</html>
